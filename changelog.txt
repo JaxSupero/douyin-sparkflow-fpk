@@ -1,1 +1,1 @@
-上游 1 处改动涉及CHANGELOG.md、DouYinSparkFlow/core、DouYinSparkFlow（如 Sync verified Hangzhou production updates (2026-12-26)），详见上游仓库。
+上游本次仅有维护类提交，功能无变化。
