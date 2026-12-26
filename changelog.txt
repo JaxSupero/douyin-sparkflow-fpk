@@ -1,1 +1,1 @@
-上游 1 处改动涉及DouYinSparkFlow/core、DouYinSparkFlow/docs、DouYinSparkFlow/tests（如 Sync Hangzhou production hotfixes into main），详见上游仓库。打包侧：preserve upstream browser engine options in fnOS patch。
+上游 1 处改动涉及CHANGELOG.md、DouYinSparkFlow/core、DouYinSparkFlow（如 Sync verified Hangzhou production updates (2026-12-26)），详见上游仓库。
