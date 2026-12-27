@@ -1,1 +1,1 @@
-上游本次仅有维护类提交，功能无变化。
+上游 5 处改动涉及DouYinSparkFlow/core、DouYinSparkFlow/tests、DouYinSparkFlow（如 harden workspace QR and refresh cleanup），详见上游仓库。
