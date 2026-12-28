@@ -1,1 +1,1 @@
-上游 5 处改动涉及DouYinSparkFlow/core、DouYinSparkFlow/tests、DouYinSparkFlow（如 harden workspace QR and refresh cleanup），详见上游仓库。
+上游 3 处改动涉及DouYinSparkFlow/webui、DouYinSparkFlow/core（如 keep QR polling through initial login hint），详见上游仓库。
