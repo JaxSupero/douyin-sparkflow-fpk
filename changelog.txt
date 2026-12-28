@@ -1,1 +1,1 @@
-上游 3 处改动涉及DouYinSparkFlow/webui、DouYinSparkFlow/core（如 keep QR polling through initial login hint），详见上游仓库。
+上游 59a2265 未带来原生包可见的功能变化。
