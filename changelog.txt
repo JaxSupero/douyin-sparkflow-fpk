@@ -1,1 +1,1 @@
-上游 59a2265 未带来原生包可见的功能变化。
+上游 1 处改动涉及DouYinSparkFlow/tests、DouYinSparkFlow/webui（如 restore clean home nicknames and one-click template editor c），详见上游仓库。
