@@ -1,1 +1,1 @@
-上游 1 处改动涉及DouYinSparkFlow/tests、DouYinSparkFlow/webui（如 restore clean home nicknames and one-click template editor c），详见上游仓库。
+上游 4 处改动涉及DouYinSparkFlow/webui、.env.example、DouYinSparkFlow/tests（如 preserve initial QR polling guard in login-workspace-v4.js），详见上游仓库。
